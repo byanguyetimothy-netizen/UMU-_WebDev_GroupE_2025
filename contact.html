@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US - URBAN FLAME RESTAURANT</title>
+    <link rel="stylesheet" href="./contact.css">
+    <title>Background Image Page</title>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">
+            <h1>🔥URBAN FLAMES<br><b>RESTAURANT</b></h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About</a></li>
+            <li><a href="contact.html" class="active">contact</a></li>
+            <li><a href="menu.html">Menue</a></li>
+            <li><a href="loc.html">Location</a></a></li>
+        </ul>
+        <form>
+            <label for="fname" style=" color: white;">Search:</label><br><input type="text" id="Sign in" name="Sign in"
+                placeholder="Enter Your Desired Page"><br>
+        </form>
+    </div>
+
+    <div class="container">
+
+        <h1>CONTACT US</h1>
+
+        <nav class="mobile-nav">
+            <button class="nav-toggle" id="navToggle">☰ MENU</button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#">Reserve a Table</a>
+                <a href="#">Order Online</a>
+                <a href="#">Catering Inquiry</a>
+            </div>
+        </nav>
+
+        <div class="contact-info">
+            <h2>URBAN FLAME RESTAURANT INFORMATION</h2>
+            <p><strong>Address:</strong> 123 Food Street, Flavor Town</p>
+            <p><strong>Phone:</strong> <a href="tel:256 745739142">256 745739142</a></p>
+            <p><strong>Email:</strong> <a
+                    href="mailto:urbanflamerestaurant@gmail.com">urbanflamerestaurant@gmail.com</a></p>
+            <p><strong>Hours:</strong> Mon–Sun: 10 AM – 11 PM</p>
+
+            <p><a href="#">Reserve a Table</a> | <a href="#">Order Online</a> | <a href="#">Catering Inquiry</a></p>
+        </div>
+
+
+        <div class="signin-form">
+            <h2>SIGN IN</h2>
+            <form id="signinForm">
+                <input type="text" id="firstName" placeholder="First Name" required>
+                <input type="text" id="lastName" placeholder="Last Name" required>
+                <button type="submit">Sign In</button>
+            </form>
+            <div id="signedInInfo" class="signed-in-info" style="display: none;">
+                <p>Welcome, <strong id="userNameDisplay"></strong>!</p>
+                <button id="signOutBtn" class="sign-out-btn">Sign Out</button>
+            </div>
+        </div>
+
+        <div class="map">
+            <h2>FIND US</h2>
+            <iframe width="100%" height="300" style="border:0; border-radius: 10px;" loading="lazy" allowfullscreen
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509469!2d144.95373631550446!3d-37.81627944202178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577c3bb2a4e78ad!2sTest%20Restaurant!5e0!3m2!1sen!2sus!4v1638460924353">
+            </iframe>
+        </div>
+
+        <div class="social-section">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <a href="#">Instagram
+                    <img src="./insta.jpeg" />
+                </a>
+                <a href="#">Facebook
+                    <img src="./face image.png" />
+                </a>
+                <a href="#">TikTok
+                    <img
+                        src="https://github.com/byanguyetimothy-netizen/UMU-_WebDev_GroupE_2025.git/tiktok image.png" />
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modal for details -->
+    <div id="detailsModal" class="details-modal" style="display:none;">
+        <div class="details-modal-content">
+            <span id="closeModalBtn" class="close-modal-btn">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDetails"></p>
+        </div>
+    </div>0745903252
+    <footer>
+        <p style="color: azure; text-align: center;"><b>© 2025 🔥URBAN FLAMES RESTAURANT. All rights reserved.</b></p>
+    </footer>
+
+    <footer class="footer">
+
+        <div class="footer-conatiner">
+            <h3>CONTACT</h3>
+            <p><strong>0778400853</strong></p>
+            <p><strong>urbanflamesrestaurant@gmail.com</strong></p>
+            <p><strong>‪+256743688411‬ @ whatsapp</strong></p>
+
+        </div>
+
+        <div class="footer-container">
+            <h3>WE OFFEER</h3>
+            <p><strong>BREAKFAST</strong></p>
+            <p><strong>LUNCH</strong></p>
+            <p><strong>SUPPER</strong></p>
+            <p><strong>DINNER</strong></p>
+        </div>
+
+        <div class="footer-conatiner">
+            <h3>SERVICES</h3>
+            <p><strong>FAST FOODS</strong></p>
+            <p><strong>MEETUP SPACE</strong></p>
+            <p><strong>FAMILY MEALS</strong></p>
+            <p><strong>DINNER RESERVATIONS</strong></p>
+        </div>
+
+        <div class="footer-conatiner">
+            <h3>DEVELOPER'S INFO</h3>
+            <p><strong>BYANGUYE TIMOTHY SSIMBWA</strong></p>
+            <p><strong>BSC EDUC (MATH & ICT)</strong></p>
+            <p><strong>2025-B221-12317</strong></p>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+
+</html>
