@@ -1,0 +1,244 @@
+.footer {
+    background: #463f3f;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 10px;
+}
+
+.footer-container h3 {
+    margin-bottom: 10px;
+}
+
+.footer-conatiner a {
+    color: #bcadad;
+    text-decoration: none;
+
+}
+
+.footer-conatiner a:hover {
+    color: white;
+}
+
+.nav {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.nav .logo h1 {
+    font-weight: 600;
+    font-family: sans-serif;
+    color: rgb(231, 231, 226);
+}
+.nav .logo b {
+    color: rgb(227, 187, 187);
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav ul li {
+    margin-right: 30px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: rgb(241, 244, 244);
+    font-weight: 500;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+
+.nav ul .active {
+    content: '';
+    width: 50%;
+    height: 3px;
+    background-color: red;
+    display: flex;
+    position: relative;
+    margin-left: 10px;
+}
+/* Section styles */
+section {
+    height: 100vh;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: #f4f4f4;
+    margin-bottom: 20px;
+}
+
+.slideshow {
+    width: 100%;
+    height: 700px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    animation: slideShow 12s infinite;
+    opacity: 0;
+}
+
+.slide:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+    animation-delay: 4s;
+}
+
+.slide:nth-child(3) {
+    animation-delay: 8s;
+}
+
+@keyframes slideShow {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.me {
+    display: flex;
+    flex-wrap: wrap;
+    width: 200px;
+    height: 200px;
+}
+
+.admins-section {
+    background: rgb(152, 141, 152);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(56, 29, 29, 0.08);
+    height: 1000px;
+}
+
+.section-title {
+    color: #d4a55e;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+}
+
+.admin-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-card {
+    background: #9ad3eb;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(84, 92, 61, 0.1);
+}
+
+.admin-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #606f0b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.admin-name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.admin-role {
+    color: #bd5113;
+    font-weight: 500;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.admin-details {
+    font-size: 0.9rem;
+    color: #63601f;
+    margin-bottom: 15px;
+}
+
+.admin-contact {
+    background: #d4c4c4;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+.reduce {
+    background-color: #606f0b;
+    height: 80px;
+    width: 400px;
+    text-align: center;
+    color: #1d4899;
+    border-radius: 25% ;
+
+}
+.container {
+    align-items: center;
+}
+.fit {
+    display: flex;
+    align-items: center;
+    flex-basis: 20%;
+    justify-content: space-between;
+}
+.contactquickinfo {
+    display: flex;
+    flex-basis: 20%;
+    justify-content: space-between;
+}
+.form-section {
+    border-radius: 5%;
+}
+.quick-info {
+   border-radius: 5%; 
+}
+li {
+    color: #e1eaf2;
+}
+.me {
+    display: flex;
+    display: flex;
+    flex-basis: 20%;
+    justify-content: space-between;
+
+}
